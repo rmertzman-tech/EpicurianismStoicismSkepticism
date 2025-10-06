@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epicurus, Stoics, and Skeptics - Ancient Philosophy Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8e44ad 0%, #3498db 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            font-style: italic;
+        }
+
+        .subtitle {
+            margin-top: 0.5rem;
+            font-size: 1rem;
+            opacity: 0.85;
+        }
+
+        nav {
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            margin: 0.25rem;
+            cursor: pointer;
+            font-size: 1rem;
+            color: #8e44ad;
+            font-weight: 500;
+            border-radius: 8px;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        nav button:hover {
+            background: #f0f0f0;
+            transform: translateY(-2px);
+        }
+
+        nav button.active {
+            background: #8e44ad;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            display: none;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            animation: fadeIn 0.5s;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: #8e44ad;
+            margin-bottom: 1.5rem;
+            font-size: 2.3rem;
+            font-weight: 400;
+            border-bottom: 3px solid #8e44ad;
+            padding-bottom: 0.75rem;
+        }
+
+        h3 {
+            color: #3498db;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            font-weight: 400;
+        }
+
+        h4 {
+            color: #16a085;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 1.3rem;
+        }
+
+        .school-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .school-card {
+            background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            border-top: 5px solid #8e44ad;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .school-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .school-card.epicurean {
+            border-top-color: #e74c3c;
+        }
+
+        .school-card.stoic {
+            border-top-color: #3498db;
+        }
+
+        .school-card.skeptic {
+            border-top-color: #95a5a6;
+        }
+
+        .school-card h4 {
+            font-size: 1.6rem;
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+
+        .concept-box {
+            background: #ecf0f1;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            border-left: 5px solid #8e44ad;
+        }
+
+        .concept-box.epicurean {
+            border-left-color: #e74c3c;
+            background: #fef5e7;
+        }
+
+        .concept-box.stoic {
+            border-left-color: #3498db;
+            background: #ebf5fb;
+        }
+
+        .concept-box.skeptic {
+            border-left-color: #95a5a6;
+            background: #f8f9f9;
+        }
+
+        .quote-box {
+            background: #fff;
+            border-left: 4px solid #8e44ad;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .quote-box cite {
+            display: block;
+            margin-top: 1rem;
+            font-style: normal;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        .comparison-table {
+            width: 100%;
+            margin: 2rem 0;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: #8e44ad;
+            color: white;
+            padding: 1rem;
+            text-align: left;
+            font-weight: 500;
+        }
+
+        .comparison-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0 2rem 3rem;
+            margin: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, #8e44ad, #3498db);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3.4rem;
+            top: 0.5rem;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #8e44ad;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #8e44ad;
+        }
+
+        .timeline-item h4 {
+            margin-top: 0;
+        }
+
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.75rem 0;
+        }
+
+        strong {
+            color: #8e44ad;
+            font-weight: 600;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+        }
+
+        .key-insight {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border-top: 4px solid #8e44ad;
+        }
+
+        .key-insight h3 {
+            margin-top: 0;
+        }
+
+        .interactive-quiz {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+
+        .quiz-question {
+            margin: 1.5rem 0;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .quiz-option {
+            display: block;
+            padding: 0.75rem 1rem;
+            margin: 0.5rem 0;
+            background: #ecf0f1;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .quiz-option:hover {
+            background: #d5dbdb;
+            border-color: #8e44ad;
+        }
+
+        .quiz-option.correct {
+            background: #d5f4e6;
+            border-color: #27ae60;
+        }
+
+        .quiz-option.incorrect {
+            background: #fadbd8;
+            border-color: #e74c3c;
+        }
+
+        button.btn {
+            background: #8e44ad;
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: all 0.3s;
+            margin: 0.5rem;
+        }
+
+        button.btn:hover {
+            background: #7d3c98;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(142, 68, 173, 0.3);
+        }
+
+        .practice-exercise {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border: 2px solid #ecf0f1;
+        }
+
+        .practice-exercise h4 {
+            margin-top: 0;
+            color: #16a085;
+        }
+
+        footer {
+            background: #34495e;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .modes-list {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+
+        .modes-list ol {
+            margin-left: 1.5rem;
+        }
+
+        .modes-list li {
+            margin: 0.75rem 0;
+            padding-left: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 1.5rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav button {
+                width: 100%;
+            }
+        }
+
+        .virtue-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .virtue-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-top: 3px solid #3498db;
+        }
+
+        .context-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border-left: 5px solid #e67e22;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Epicurus, Stoics, and Skeptics</h1>
+        <p>Three Paths to Tranquility in Ancient Philosophy</p>
+        <div class="subtitle">Based on Norman Melchert's "The Great Conversation"</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><button class="nav-btn active" data-section="overview">Overview</button></li>
+            <li><button class="nav-btn" data-section="epicureanism">Epicureanism</button></li>
+            <li><button class="nav-btn" data-section="stoicism">Stoicism</button></li>
+            <li><button class="nav-btn" data-section="skepticism">Skepticism</button></li>
+            <li><button class="nav-btn" data-section="comparison">Comparison</button></li>
+            <li><button class="nav-btn" data-section="practice">Practice & Quiz</button></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Overview Section -->
+        <section id="overview" class="section active">
+            <h2>The Hellenistic Quest for Tranquility</h2>
+
+            <div class="context-box">
+                <h3>Historical Context</h3>
+                <p><strong>The Hellenistic Period (c. 300 BCE - 100 CE)</strong></p>
+                <p>After Alexander the Great's death, the Greek world fragmented. The old <em>polis</em>-centered life collapsed, creating profound anxiety about how to live well in a cosmopolitan, uncertain world. Philosophy shifted from theoretical questions to practical guidance for achieving <strong>ataraxia</strong> (ἀταραξία) - tranquility or peace of mind.</p>
+            </div>
+
+            <p style="font-size: 1.2rem; margin: 2rem 0;">
+                Three influential schools emerged, each offering a distinct path to the good life. While they disagreed on metaphysics and epistemology, all shared a therapeutic conception of philosophy: <strong>philosophy as medicine for the soul</strong>.
+            </p>
+
+            <div class="school-grid">
+                <div class="school-card epicurean">
+                    <h4>🌿 Epicureanism</h4>
+                    <p><strong>Founder:</strong> Epicurus (341-270 BCE)</p>
+                    <p><strong>Location:</strong> The Garden (Athens)</p>
+                    <p><strong>Core Goal:</strong> Pleasure through absence of pain</p>
+                    <p><strong>Method:</strong> Eliminate false fears; moderate desires</p>
+                    <p><strong>Metaphysics:</strong> Atomistic materialism</p>
+                    <p><strong>Lifestyle:</strong> Withdrawal from public life; simple living; friendship</p>
+                </div>
+
+                <div class="school-card stoic">
+                    <h4>🏛️ Stoicism</h4>
+                    <p><strong>Founder:</strong> Zeno of Citium (c. 334-262 BCE)</p>
+                    <p><strong>Location:</strong> The Stoa (Athens)</p>
+                    <p><strong>Core Goal:</strong> Virtue as only true good</p>
+                    <p><strong>Method:</strong> Live according to nature; accept fate</p>
+                    <p><strong>Metaphysics:</strong> Pantheistic materialism</p>
+                    <p><strong>Lifestyle:</strong> Duty to cosmopolis; focus on what's "up to us"</p>
+                </div>
+
+                <div class="school-card skeptic">
+                    <h4>❓ Skepticism</h4>
+                    <p><strong>Founder:</strong> Pyrrho (c. 360-270 BCE)</p>
+                    <p><strong>Location:</strong> Various (+ Plato's Academy)</p>
+                    <p><strong>Core Goal:</strong> Tranquility through non-belief</p>
+                    <p><strong>Method:</strong> Suspend judgment on all truth claims</p>
+                    <p><strong>Metaphysics:</strong> Agnostic/none</p>
+                    <p><strong>Lifestyle:</strong> Follow custom and appearance without commitment</p>
+                </div>
+            </div>
+
+            <div class="key-insight">
+                <h3>The Central Paradox</h3>
+                <p>All three schools seek the same goal—<strong>ataraxia</strong> (tranquility)—but through radically different means:</p>
+                <ul>
+                    <li><strong>Epicureans:</strong> Knowledge frees us from fear (of death, gods, fate)</li>
+                    <li><strong>Stoics:</strong> Knowledge shows us only virtue matters; externals are indifferent</li>
+                    <li><strong>Skeptics:</strong> Abandoning the quest for knowledge brings peace</li>
+                </ul>
+                <p style="margin-top: 1rem;">This raises a profound question: <em>Does the good life require knowing the truth, or does seeking truth itself disturb our peace?</em></p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>c. 341-270 BCE: Epicurus</h4>
+                    <p>Founded the Garden in Athens; taught atomism and refined hedonism</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>c. 334-262 BCE: Zeno of Citium</h4>
+                    <p>Founded Stoicism; taught in the Stoa Poikile (Painted Porch)</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>c. 360-270 BCE: Pyrrho</h4>
+                    <p>Traveled with Alexander to India; founded Skepticism</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>c. 280-206 BCE: Chrysippus</h4>
+                    <p>Systematized Stoic logic and physics; "Without Chrysippus, there would be no Stoa"</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>1st-2nd Century CE: Roman Stoics</h4>
+                    <p>Seneca, Epictetus, Marcus Aurelius - emphasized practical ethics</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Epicureanism Section -->
+        <section id="epicureanism" class="section">
+            <h2>Epicureanism: The Philosophy of Pleasure</h2>
+
+            <div class="quote-box">
+                "Death is nothing to us. When we exist, death is not yet present, and when death is present, then we do not exist."
+                <cite>— Epicurus, Letter to Menoeceus</cite>
+            </div>
+
+            <h3>Core Metaphysics</h3>
+
+            <div class="concept-box epicurean">
+                <h4>Atomism</h4>
+                <p>Following Democritus, Epicurus taught that reality consists entirely of <strong>atoms</strong> (indivisible particles) moving through <strong>void</strong> (empty space). Everything that exists—including souls, gods, and thoughts—is material.</p>
+                <ul>
+                    <li>Atoms differ in shape, size, and weight</li>
+                    <li>All phenomena result from atomic combinations and collisions</li>
+                    <li>Soul consists of fine, smooth atoms dispersed through the body</li>
+                    <li>At death, soul atoms disperse—personal existence ends completely</li>
+                </ul>
+            </div>
+
+            <div class="concept-box epicurean">
+                <h4>The Swerve (Clinamen)</h4>
+                <p>Atoms occasionally "swerve" unpredictably from their downward path. This innovation solves two problems:</p>
+                <ol>
+                    <li><strong>Collision:</strong> Without swerve, parallel falling atoms would never meet</li>
+                    <li><strong>Freedom:</strong> Swerve introduces indeterminacy, allowing for free will</li>
+                </ol>
+                <p>Critics (especially Stoics) ridiculed this as ad hoc and unsupported by evidence.</p>
+            </div>
+
+            <div class="concept-box epicurean">
+                <h4>Indifferent Gods</h4>
+                <p>Gods exist—they are atomic beings living in perfect bliss in spaces between worlds (<em>intermundia</em>). However:</p>
+                <ul>
+                    <li>They have no interest in human affairs</li>
+                    <li>They neither created the cosmos nor intervene in it</li>
+                    <li>Prayer and sacrifice are pointless</li>
+                    <li>We can contemplate them as ideals of tranquility</li>
+                </ul>
+                <p><strong>Implication:</strong> No need to fear divine punishment or curry favor through piety</p>
+            </div>
+
+            <h3>Ethics: Refined Hedonism</h3>
+
+            <p>Epicurus's central claim: <strong>Pleasure (ἡδονή) is the highest good; pain (ἀλγηδών) is the greatest evil.</strong></p>
+
+            <p>But this is <em>refined</em> hedonism, not crude sensual indulgence:</p>
+
+            <div class="concept-box epicurean">
+                <h4>Types of Pleasure</h4>
+                <table style="width: 100%; margin-top: 1rem;">
+                    <tr>
+                        <td style="padding: 0.5rem; background: #fff; border-radius: 4px; margin: 0.25rem;">
+                            <strong>Kinetic Pleasure:</strong> Active enjoyment (eating when hungry, drinking when thirsty)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 0.5rem; background: #fff; border-radius: 4px; margin: 0.25rem;">
+                            <strong>Katastematic Pleasure:</strong> Absence of pain (<em>aponia</em> for body, <em>ataraxia</em> for mind) - <em>superior and sustainable</em>
+                        </td>
+                    </tr>
+                </table>
+                
+                <p style="margin-top: 1rem;"><strong>Key insight:</strong> Once you reach the state of no pain, more intense pleasures don't increase happiness—they only vary it. The wise person seeks stable tranquility, not peak experiences.</p>
+            </div>
+
+            <div class="concept-box epicurean">
+                <h4>Classifying Desires</h4>
+                <ol>
+                    <li><strong>Natural and Necessary:</strong> Food, water, shelter, safety — <em>satisfy these</em></li>
+                    <li><strong>Natural but Unnecessary:</strong> Gourmet food, sexual pleasure — <em>enjoy moderately if available</em></li>
+                    <li><strong>Neither Natural nor Necessary:</strong> Wealth, fame, power — <em>reject these; they cause more pain than pleasure</em></li>
+                </ol>
+                <p style="margin-top: 1rem;"><strong>Strategy:</strong> Minimize desires to minimize disappointment. Self-sufficiency (αὐτάρκεια) is key to happiness.</p>
+            </div>
+
+            <h3>The Four-Part Cure (Tetrapharmakos)</h3>
+
+            <div class="school-grid">
+                <div class="concept-box epicurean">
+                    <h4>1. Don't Fear the Gods</h4>
+                    <p>They don't intervene in human affairs. You can't offend them; they can't punish you.</p>
+                </div>
+
+                <div class="concept-box epicurean">
+                    <h4>2. Don't Fear Death</h4>
+                    <p>Death is complete annihilation. You won't experience being dead. "Death is nothing to us."</p>
+                </div>
+
+                <div class="concept-box epicurean">
+                    <h4>3. Good is Easy to Obtain</h4>
+                    <p>Basic needs are simple. Bread, water, shelter, friendship—these are achievable for most.</p>
+                </div>
+
+                <div class="concept-box epicurean">
+                    <h4>4. Evil is Easy to Endure</h4>
+                    <p>Intense pain is brief; chronic pain can be mentally managed. Focus on past and future pleasures.</p>
+                </div>
+            </div>
+
+            <h3>Practical Wisdom</h3>
+
+            <div class="concept-box epicurean">
+                <h4>Friendship</h4>
+                <p>Friendship is <em>essential</em> for happiness—perhaps the greatest pleasure. The Garden was a community of friends philosophizing together.</p>
+                <p><strong>Paradox:</strong> Epicurus says friendship is instrumentally valuable (for security, pleasure) yet also treats it as intrinsically valuable. Critics note this tension.</p>
+            </div>
+
+            <div class="concept-box epicurean">
+                <h4>"Live Unknown" (Λάθε βιώσας)</h4>
+                <p>Withdraw from politics and public life. Fame, political power, and public recognition bring more anxiety than pleasure.</p>
+                <ul>
+                    <li>Competition creates enemies</li>
+                    <li>Public scrutiny generates stress</li>
+                    <li>Political failure causes shame</li>
+                    <li>Success creates vulnerability</li>
+                </ul>
+                <p><strong>Better:</strong> Private life with friends, simple pleasures, philosophical conversation</p>
+            </div>
+
+            <div class="concept-box epicurean">
+                <h4>Prudence (Phronesis)</h4>
+                <p>Practical wisdom guides pleasure-seeking. Sometimes we:</p>
+                <ul>
+                    <li>Endure pain for greater pleasure later (exercise, study)</li>
+                    <li>Forgo pleasure to avoid greater pain (avoid overeating, dangerous affairs)</li>
+                    <li>Calculate long-term consequences of choices</li>
+                </ul>
+                <p>Prudence, not pleasure itself, is the highest virtue—it enables sustainable happiness.</p>
+            </div>
+
+            <div class="key-insight">
+                <h3>Epicurean Vision of the Good Life</h3>
+                <p>The wise Epicurean:</p>
+                <ul>
+                    <li>Lives simply in a community of friends (The Garden as model)</li>
+                    <li>Enjoys intellectual pleasures (philosophy, conversation, literature)</li>
+                    <li>Remains self-sufficient and independent</li>
+                    <li>Feels no anxiety about death or divine punishment</li>
+                    <li>Maintains stable tranquility rather than chasing peak experiences</li>
+                    <li>Withdraws from politics and public ambition</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Stoicism Section -->
+        <section id="stoicism" class="section">
+            <h2>Stoicism: Living According to Nature</h2>
+
+            <div class="quote-box">
+                "Some things are up to us, and some things are not up to us. Our opinions are up to us, and our impulses, desires, aversions—in short, whatever is our own doing. Our bodies are not up to us, nor our possessions, our reputations, or our public offices, or, that is, whatever is not our own doing."
+                <cite>— Epictetus, Enchiridion 1</cite>
+            </div>
+
+            <h3>Core Metaphysics</h3>
+
+            <div class="concept-box stoic">
+                <h4>Materialist Pantheism</h4>
+                <p>Everything is material, including God. But God isn't separate from the universe—<strong>God IS the universe</strong>, understood as:</p>
+                <ul>
+                    <li><strong>Logos (Λόγος):</strong> Divine rational principle organizing all</li>
+                    <li><strong>Pneuma (Πνεῦμα):</strong> Vital breath/spirit pervading matter</li>
+                    <li><strong>Zeus/Nature/Providence:</strong> All names for the same divine rationality</li>
+                    <li><strong>Fate (Εἱμαρμένη):</strong> Necessary unfolding of rational plan</li>
+                </ul>
+                <p><strong>Implication:</strong> The universe is providentially ordered. Everything happens for a reason according to divine rationality.</p>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>Cosmic Determinism</h4>
+                <p>Everything that happens is determined by prior causes in an unbreakable chain. Yet humans are free in a special sense:</p>
+                <ul>
+                    <li><strong>External events:</strong> Determined by fate</li>
+                    <li><strong>Our assent to impressions:</strong> Up to us (volition)</li>
+                    <li><strong>Freedom:</strong> Acting in accordance with our rational nature</li>
+                </ul>
+                <p>Like a dog tied to a cart—it can walk willingly alongside or be dragged. Either way, it goes where the cart goes.</p>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>Conflagration and Renewal</h4>
+                <p>The cosmos periodically dissolves into pure fire (ἐκπύρωσις), then regenerates. This eternal return produces the same cosmos infinitely.</p>
+            </div>
+
+            <h3>Ethics: Virtue as the Only Good</h3>
+
+            <p>Central Stoic claim: <strong>Only virtue (ἀρετή) is genuinely good. Only vice is genuinely bad. Everything else is indifferent (ἀδιάφορα).</strong></p>
+
+            <div class="concept-box stoic">
+                <h4>The Stoic Value Hierarchy</h4>
+                <table style="width: 100%; margin-top: 1rem;">
+                    <tr>
+                        <td style="padding: 1rem; background: #d5f4e6; border-radius: 4px;">
+                            <strong>Good (Ἀγαθόν):</strong> Virtue only (wisdom, courage, justice, temperance)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 1rem; background: #fadbd8; border-radius: 4px; margin-top: 0.5rem;">
+                            <strong>Bad (Κακόν):</strong> Vice only (foolishness, cowardice, injustice, intemperance)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 1rem; background: #f8f9fa; border-radius: 4px; margin-top: 0.5rem;">
+                            <strong>Indifferent (Ἀδιάφορον):</strong> Health, wealth, reputation, life itself, death, pain, pleasure
+                        </td>
+                    </tr>
+                </table>
+
+                <p style="margin-top: 1rem;"><strong>Preferred Indifferents (Προηγμένα):</strong> Health, wealth, etc.—naturally preferred but not "good" in the technical sense. We pursue them <em>appropriately</em> but don't make happiness depend on them.</p>
+            </div>
+
+            <h3>The Four Cardinal Virtues</h3>
+
+            <div class="virtue-grid">
+                <div class="virtue-card">
+                    <h4>Wisdom (Φρόνησις)</h4>
+                    <p>Knowledge of good and evil; right judgment about what matters</p>
+                </div>
+                <div class="virtue-card">
+                    <h4>Courage (Ἀνδρεία)</h4>
+                    <p>Endurance in face of difficulty; proper judgment about what to fear</p>
+                </div>
+                <div class="virtue-card">
+                    <h4>Justice (Δικαιοσύνη)</h4>
+                    <p>Giving each their due; social virtue; cosmopolitan concern</p>
+                </div>
+                <div class="virtue-card">
+                    <h4>Temperance (Σωφροσύνη)</h4>
+                    <p>Self-control; proper ordering of desires and impulses</p>
+                </div>
+            </div>
+
+            <p style="margin: 1.5rem 0;"><strong>Unity of Virtue:</strong> All virtues are really one—knowledge of good and evil. You can't have one without the others. The wise person possesses all virtues perfectly; everyone else is equally foolish.</p>
+
+            <h3>Living According to Nature</h3>
+
+            <div class="concept-box stoic">
+                <h4>What "Nature" Means</h4>
+                <ol>
+                    <li><strong>Universal Nature:</strong> The rational order of the cosmos (Logos/Providence)</li>
+                    <li><strong>Human Nature:</strong> Our essence as rational beings</li>
+                    <li><strong>Individual Nature:</strong> Our particular role and circumstances</li>
+                </ol>
+                <p style="margin-top: 1rem;">To "live according to nature" means: use reason to fulfill your role in the cosmic order while accepting providential fate.</p>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>Oikeiosis (Οἰκείωσις) - Natural Development</h4>
+                <p>Natural progression of concern:</p>
+                <ol>
+                    <li><strong>Infancy:</strong> Self-preservation instinct</li>
+                    <li><strong>Childhood:</strong> Concern extends to family</li>
+                    <li><strong>Maturity:</strong> Recognition of shared rationality with all humans</li>
+                    <li><strong>Wisdom:</strong> Cosmopolitan concern for all rational beings</li>
+                </ol>
+                <p style="margin-top: 1rem;">The wise person recognizes all humans as fellow citizens of the <em>cosmopolis</em> (world-city), governed by universal natural law.</p>
+            </div>
+
+            <h3>Practical Stoic Exercises</h3>
+
+            <div class="concept-box stoic">
+                <h4>The Dichotomy of Control</h4>
+                <p><strong>Core practice:</strong> Distinguish rigorously between:</p>
+                <ul>
+                    <li><strong>What's "up to us" (ἐφ᾽ ἡμῖν):</strong> Our judgments, intentions, desires, aversions, use of impressions</li>
+                    <li><strong>What's "not up to us":</strong> Body, property, reputation, office, externals generally</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Prescription:</strong> Care only about what's up to us. For externals, pursue them appropriately but remain indifferent to outcomes.</p>
+                <p><strong>Example:</strong> Prepare well for a speech (up to you), but don't be disturbed if audience reacts badly (not up to you).</p>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>Amor Fati - Love of Fate</h4>
+                <p>Since Providence orders all rationally, <strong>everything that happens is ultimately good</strong>. The wise person doesn't just accept fate but <em>loves</em> it.</p>
+                <p>Marcus Aurelius: "A blazing fire makes flame and brightness out of everything that is thrown into it."</p>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>Negative Visualization (Praemeditatio Malorum)</h4>
+                <p>Regularly contemplate losing what you value:</p>
+                <ul>
+                    <li>Prepares you emotionally for loss</li>
+                    <li>Increases gratitude for what you have now</li>
+                    <li>Reminds you that externals are "preferred indifferents"</li>
+                </ul>
+                <p>"When you kiss your child, say silently: 'Tomorrow you may be dead.'" (Epictetus)</p>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>The View from Above</h4>
+                <p>Imagine viewing Earth from cosmic perspective—your troubles shrink to insignificance. This cultivates proper proportion and reduces emotional reactivity.</p>
+                <p>Marcus Aurelius practiced this daily to maintain philosophical detachment from political turmoil.</p>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>Discipline of Assent</h4>
+                <p><strong>Three-step process:</strong></p>
+                <ol>
+                    <li><strong>Impression occurs:</strong> "This seems bad"</li>
+                    <li><strong>Pause before assent:</strong> Examine the impression philosophically</li>
+                    <li><strong>Assent only to accurate judgments:</strong> "This is merely a preferred indifferent; it cannot harm my virtue"</li>
+                </ol>
+                <p>The undisciplined person gives immediate assent to impressions. The wise person scrutinizes all impressions.</p>
+            </div>
+
+            <div class="key-insight">
+                <h3>Stoic Vision of the Good Life</h3>
+                <p>The wise Stoic:</p>
+                <ul>
+                    <li>Maintains perfect tranquility regardless of external circumstances</li>
+                    <li>Fulfills duties to family, community, and cosmopolis</li>
+                    <li>Remains emotionally undisturbed by loss, pain, or death</li>
+                    <li>Views everything that happens as providentially ordered</li>
+                    <li>Cares intensely about virtue; indifferent to externals</li>
+                    <li>Treats all rational beings as fellow citizens of the cosmos</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Later Roman Stoics:</strong> Seneca (statesman/playwright), Epictetus (former slave), Marcus Aurelius (emperor)—demonstrated Stoicism's applicability across social stations.</p>
+            </div>
+        </section>
+
+        <!-- Skepticism Section -->
+        <section id="skepticism" class="section">
+            <h2>Skepticism: Suspension of Judgment</h2>
+
+            <div class="quote-box">
+                "To every argument an equal argument is opposed."
+                <cite>— Pyrrhonian Motto</cite>
+            </div>
+
+            <h3>Two Skeptical Traditions</h3>
+
+            <div class="school-grid">
+                <div class="concept-box skeptic">
+                    <h4>Academic Skepticism</h4>
+                    <p><strong>Location:</strong> Plato's Academy (later phase)</p>
+                    <p><strong>Key figures:</strong> Arcesilaus, Carneades</p>
+                    <p><strong>Target:</strong> Stoic claims to knowledge</p>
+                    <p><strong>Method:</strong> Dialectical refutation of dogmatic positions</p>
+                    <p><strong>Practical stance:</strong> Act on probability without claiming certainty</p>
+                </div>
+
+                <div class="concept-box skeptic">
+                    <h4>Pyrrhonian Skepticism</h4>
+                    <p><strong>Founder:</strong> Pyrrho of Elis</p>
+                    <p><strong>Later systematizer:</strong> Sextus Empiricus</p>
+                    <p><strong>Method:</strong> Balance opposing arguments to induce <em>epoché</em></p>
+                    <p><strong>Goal:</strong> Complete suspension of judgment about truth</p>
+                    <p><strong>Result:</strong> <em>Ataraxia</em> follows suspension like shadow follows body</p>
+                </div>
+            </div>
+
+            <h3>Pyrrhonian Method</h3>
+
+            <div class="concept-box skeptic">
+                <h4>The Core Strategy</h4>
+                <ol>
+                    <li><strong>Isostheneia (Ἰσοσθένεια):</strong> For every argument, construct an equal and opposite argument</li>
+                    <li><strong>Epoché (Ἐποχή):</strong> Suspension of judgment results from equipollence of arguments</li>
+                    <li><strong>Ataraxia (Ἀταραξία):</strong> Tranquility follows suspension of judgment</li>
+                </ol>
+                <p style="margin-top: 1rem;"><strong>Key insight:</strong> The disease is <em>dogmatism</em> (believing you know the truth). Skepticism is the cure—but it cures by eliminating belief, not by establishing contrary beliefs.</p>
+            </div>
+
+            <h3>The Ten Modes of Aenesidemus</h3>
+
+            <div class="modes-list">
+                <p><strong>Ten ways to induce suspension of judgment:</strong></p>
+                <ol>
+                    <li><strong>Variation among animals:</strong> Different species perceive differently—which is accurate?</li>
+                    <li><strong>Variation among humans:</strong> Taste, smell, sight differ between people</li>
+                    <li><strong>Different sense organs:</strong> Eye vs. ear vs. touch give different information about same object</li>
+                    <li><strong>Different circumstances:</strong> Sick vs. healthy, drunk vs. sober perceive differently</li>
+                    <li><strong>Different positions/distances/locations:</strong> Tower looks round from distance, square close up</li>
+                    <li><strong>Mixtures:</strong> Nothing perceived pure; always mixed with air, light, moisture</li>
+                    <li><strong>Different quantities:</strong> Scraped horn is white; intact horn is black</li>
+                    <li><strong>Relativity:</strong> All things relative to perceiver and circumstances</li>
+                    <li><strong>Frequency/rarity:</strong> Sun impressive because seen daily; would be amazing if rare</li>
+                    <li><strong>Customs/laws/beliefs:</strong> What's virtuous in one culture is vice in another</li>
+                </ol>
+            </div>
+
+            <h3>The Five Modes of Agrippa</h3>
+
+            <div class="concept-box skeptic">
+                <p><strong>More systematic refutation of claims to knowledge:</strong></p>
+                <ol>
+                    <li><strong>Disagreement (Diaphonia):</strong> Experts disagree on virtually everything—whom to trust?</li>
+                    <li><strong>Infinite Regress (Diallelus):</strong> Every proof requires another proof, ad infinitum</li>
+                    <li><strong>Relativity (Pros ti):</strong> Things appear differently relative to different perceivers/circumstances</li>
+                    <li><strong>Hypothesis (Hypothesis):</strong> All arguments start from unproven assumptions</li>
+                    <li><strong>Circular Reasoning (Diallelus):</strong> Arguments often presuppose what they aim to prove</li>
+                </ol>
+            </div>
+
+            <h3>Living as a Skeptic</h3>
+
+            <div class="concept-box skeptic">
+                <h4>The Practical Problem</h4>
+                <p><strong>Objection:</strong> "If you have no beliefs, you can't act. You'll starve to death!"</p>
+                <p><strong>Skeptic response:</strong> We follow <em>appearances</em> without <em>believing</em> they represent reality.</p>
+            </div>
+
+            <div class="concept-box skeptic">
+                <h4>Four Guides to Life</h4>
+                <ol>
+                    <li><strong>Nature:</strong> Follow natural impulses (hunger → eat) without beliefs about "good" food</li>
+                    <li><strong>Feeling:</strong> Respond to pleasure/pain as guides without beliefs about "the good"</li>
+                    <li><strong>Law and Custom:</strong> Follow social conventions without believing them true</li>
+                    <li><strong>Arts and Skills:</strong> Practice crafts learned through habituation</li>
+                </ol>
+                <p style="margin-top: 1rem;">The Skeptic acts normally but holds no <em>dogmatic beliefs</em> about how things really are.</p>
+            </div>
+
+            <div class="concept-box skeptic">
+                <h4>Skepticism as Therapy</h4>
+                <p>Sextus Empiricus compared Skepticism to a laxative that purges itself along with everything else.</p>
+                <ul>
+                    <li>Dogmatism is the disease (believing you know truth causes anxiety)</li>
+                    <li>Skepticism is the cure (showing all beliefs are unjustified)</li>
+                    <li>Health is tranquility (not caring about truth claims brings peace)</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>The Skeptic doesn't claim "nothing can be known" (that would be dogmatic). Rather: "I have found no adequate justification for any claim to knowledge."</strong></p>
+            </div>
+
+            <h3>Academic vs. Pyrrhonian Skepticism</h3>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Aspect</th>
+                        <th>Academic Skepticism</th>
+                        <th>Pyrrhonian Skepticism</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Epistemology</strong></td>
+                        <td>Knowledge impossible, but probability accessible</td>
+                        <td>Suspend judgment entirely—no probability claims</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Practice</strong></td>
+                        <td>Act on what seems probable</td>
+                        <td>Follow appearances and custom without belief</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Target</strong></td>
+                        <td>Stoic epistemology specifically</td>
+                        <td>All dogmatic philosophy</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Self-application</strong></td>
+                        <td>"We know that we don't know" (problematic?)</td>
+                        <td>"We make no claims"—thorough self-consistency</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="key-insight">
+                <h3>Skeptical Vision of the Good Life</h3>
+                <p>The wise Skeptic:</p>
+                <ul>
+                    <li>Makes no claims about reality, truth, or knowledge</li>
+                    <li>Lives by appearances, custom, and natural impulses</li>
+                    <li>Experiences tranquility through indifference to truth claims</li>
+                    <li>Constructs balanced arguments to maintain suspension of judgment</li>
+                    <li>Sees philosophy as therapeutic—curing the disease of dogmatism</li>
+                    <li>Acts normally but without metaphysical commitments</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>The Paradox:</strong> Skepticism achieves the same goal as dogmatic philosophies (ataraxia) by opposite means—not through knowledge but through abandoning the quest for knowledge.</p>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section id="comparison" class="section">
+            <h2>Comparing the Three Schools</h2>
+
+            <h3>The Quest for Ataraxia: Three Paths</h3>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Dimension</th>
+                        <th>Epicureanism</th>
+                        <th>Stoicism</th>
+                        <th>Skepticism</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Metaphysics</strong></td>
+                        <td>Atomistic materialism; no providence; gods indifferent</td>
+                        <td>Pantheistic materialism; divine providence; determinism</td>
+                        <td>Agnostic; suspend judgment on all metaphysical claims</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Highest Good</strong></td>
+                        <td>Pleasure (especially absence of pain)</td>
+                        <td>Virtue only</td>
+                        <td>Tranquility through non-belief</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Knowledge Claim</strong></td>
+                        <td>Confident in sense perception (with proper interpretation)</td>
+                        <td>Cataleptic impressions provide certainty for the wise</td>
+                        <td>No certain knowledge possible; suspend judgment</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Path to Tranquility</strong></td>
+                        <td>Eliminate false fears (death, gods); moderate desires</td>
+                        <td>Recognize only virtue matters; internals are indifferent</td>
+                        <td>Stop seeking truth; suspend all beliefs</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Attitude to Externals</strong></td>
+                        <td>Minimize dependence; prefer simple pleasures</td>
+                        <td>Indifferent but prefer some (health, wealth) appropriately</td>
+                        <td>Follow appearances without believing they're good/bad</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Social/Political Life</strong></td>
+                        <td>Withdraw from politics; "live unknown"; cultivate friendship</td>
+                        <td>Fulfill duties to cosmopolis; serve community; natural law</td>
+                        <td>Follow custom and law without metaphysical commitment</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Death</strong></td>
+                        <td>"Nothing to us"—complete annihilation; don't fear what you won't experience</td>
+                        <td>Indifferent; return to cosmic fire; accept as providence</td>
+                        <td>Suspend judgment about what death is; follow life instinct</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Philosophy as...</strong></td>
+                        <td>Therapy eliminating false beliefs about harms</td>
+                        <td>Training for virtue; understanding cosmic order</td>
+                        <td>Therapy eliminating all beliefs (the disease is dogmatism)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Shared Commitments</h3>
+
+            <div class="key-insight">
+                <p>Despite profound disagreements, all three schools share:</p>
+                <ol>
+                    <li><strong>Goal:</strong> Ataraxia (tranquility/peace of mind) as highest aim</li>
+                    <li><strong>Method:</strong> Philosophy as practical guide to living, not theoretical speculation</li>
+                    <li><strong>Therapy:</strong> Philosophy cures the troubled soul</li>
+                    <li><strong>Focus:</strong> Ethics primary; physics/logic serve ethical ends</li>
+                    <li><strong>Context:</strong> Response to Hellenistic anxiety after collapse of polis</li>
+                    <li><strong>Individualism:</strong> Focus on individual's internal state more than political community</li>
+                </ol>
+            </div>
+
+            <h3>Critical Tensions</h3>
+
+            <div class="concept-box epicurean">
+                <h4>Problems for Epicureanism</h4>
+                <ul>
+                    <li><strong>The swerve:</strong> Seems ad hoc; no independent evidence</li>
+                    <li><strong>Friendship:</strong> Instrumentally valuable yet treated as intrinsically valuable—contradiction?</li>
+                    <li><strong>Withdrawal:</strong> Is complete withdrawal from civic life morally defensible?</li>
+                    <li><strong>Death:</strong> Does "death is nothing" really eliminate fear? What about dying process?</li>
+                    <li><strong>Gods:</strong> If gods are material atoms, how do they remain unchanging and perfect?</li>
+                </ul>
+            </div>
+
+            <div class="concept-box stoic">
+                <h4>Problems for Stoicism</h4>
+                <ul>
+                    <li><strong>Providence vs. evil:</strong> How can a rational, providential universe contain so much suffering?</li>
+                    <li><strong>Preferred indifferents:</strong> If health/wealth don't matter, why prefer them? Seems inconsistent.</li>
+                    <li><strong>Emotions:</strong> Can humans really eliminate all disturbing emotions? Is this even desirable?</li>
+                    <li><strong>Radical discontinuity:</strong> Only the perfectly wise are virtuous; everyone else equally vicious—too extreme?</li>
+                    <li><strong>Determinism vs. responsibility:</strong> If all is fated, how can we be morally responsible?</li>
+                </ul>
+            </div>
+
+            <div class="concept-box skeptic">
+                <h4>Problems for Skepticism</h4>
+                <ul>
+                    <li><strong>Pragmatic objection:</strong> Can you really live without beliefs? Seems psychologically impossible.</li>
+                    <li><strong>Self-refutation:</strong> "I believe that I should suspend belief"—is this not a belief?</li>
+                    <li><strong>Moral paralysis:</strong> Without beliefs about good/bad, can you act morally?</li>
+                    <li><strong>Selective skepticism:</strong> Skeptic follows custom but suspends judgment about truth—why not suspend judgment about custom?</li>
+                    <li><strong>Epistemic optimism:</strong> Can you really construct equal arguments on every question?</li>
+                </ul>
+            </div>
+
+            <h3>Melchert's Assessment</h3>
+
+            <div class="key-insight">
+                <h3>Lasting Significance</h3>
+                <p>These schools represent enduring philosophical tensions:</p>
+                <ul>
+                    <li><strong>Pleasure vs. Virtue:</strong> Is happiness about feeling good or being good?</li>
+                    <li><strong>Withdrawal vs. Engagement:</strong> Should the wise person retreat from or engage with political life?</li>
+                    <li><strong>Knowledge vs. Tranquility:</strong> Does truth-seeking disturb peace, or does knowledge enable it?</li>
+                    <li><strong>Dogmatism vs. Skepticism:</strong> Can we know truth with certainty, or should we suspend judgment?</li>
+                </ul>
+                
+                <p style="margin-top: 1.5rem;">These debates recur throughout Western philosophy:</p>
+                <ul>
+                    <li>Epicureanism influences utilitarianism, secular humanism, scientific materialism</li>
+                    <li>Stoicism influences Christian ethics, Kantian duty, cognitive-behavioral therapy, resilience training</li>
+                    <li>Skepticism influences empiricism, pragmatism, postmodern epistemology, scientific skepticism</li>
+                </ul>
+
+                <p style="margin-top: 1.5rem;"><strong>Central Question Remains:</strong> Can philosophy provide secure guidance for living, or does the quest for philosophical certainty itself undermine the tranquility it seeks?</p>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section id="practice" class="section">
+            <h2>Practice & Assessment</h2>
+
+            <div class="practice-exercise">
+                <h4>Exercise 1: Identifying Philosophical Positions</h4>
+                <p>Which school would make each statement? Explain your reasoning.</p>
+                <ol>
+                    <li>"The universe is rationally ordered, and everything happens according to divine providence."</li>
+                    <li>"I cannot determine whether the soul is immortal, so I suspend judgment on the matter."</li>
+                    <li>"Death is the dissolution of atomic particles. There's nothing to fear in non-existence."</li>
+                    <li>"External events cannot harm me, only my judgments about them can disturb my peace."</li>
+                    <li>"For every argument claiming X is good, an equally strong argument shows X is bad."</li>
+                </ol>
+            </div>
+
+            <div class="practice-exercise">
+                <h4>Exercise 2: Philosophical Application</h4>
+                <p><strong>Scenario:</strong> You're facing a difficult decision about whether to pursue a prestigious but stressful career opportunity.</p>
+                <p><strong>Task:</strong> How would each school advise you? Write a paragraph from each perspective:</p>
+                <ul>
+                    <li><strong>Epicurean advice:</strong> Focus on pleasure, pain, and tranquility...</li>
+                    <li><strong>Stoic advice:</strong> Consider what's up to you vs. not up to you...</li>
+                    <li><strong>Skeptical advice:</strong> Question your assumptions about "prestigious" and "stressful"...</li>
+                </ul>
+            </div>
+
+            <div class="practice-exercise">
+                <h4>Exercise 3: Philosophical Dialogue</h4>
+                <p>Write a dialogue between an Epicurean, Stoic, and Skeptic debating: <strong>"What should we fear in life?"</strong></p>
+                <p>Make sure each character argues from their school's principles and responds to the others' objections.</p>
+            </div>
+
+            <div class="interactive-quiz">
+                <h3>Self-Assessment Quiz</h3>
+
+                <div class="quiz-question" id="q1">
+                    <p><strong>1. What is ataraxia?</strong></p>
+                    <div class="quiz-option" data-correct="true">Tranquility or peace of mind</div>
+                    <div class="quiz-option" data-correct="false">The atomic swerve that enables free will</div>
+                    <div class="quiz-option" data-correct="false">The Stoic term for preferred indifferents</div>
+                    <div class="quiz-option" data-correct="false">Suspension of judgment in Skepticism</div>
+                </div>
+
+                <div class="quiz-question" id="q2">
+                    <p><strong>2. According to Epicurus, which type of pleasure is superior?</strong></p>
+                    <div class="quiz-option" data-correct="false">Kinetic pleasure (active enjoyment)</div>
+                    <div class="quiz-option" data-correct="true">Katastematic pleasure (absence of pain)</div>
+                    <div class="quiz-option" data-correct="false">Intellectual pleasure exclusively</div>
+                    <div class="quiz-option" data-correct="false">All pleasures are equally valuable</div>
+                </div>
+
+                <div class="quiz-question" id="q3">
+                    <p><strong>3. What is the Stoic "dichotomy of control"?</strong></p>
+                    <div class="quiz-option" data-correct="false">The division between good and evil</div>
+                    <div class="quiz-option" data-correct="true">Distinguishing what's up to us from what's not up to us</div>
+                    <div class="quiz-option" data-correct="false">The difference between virtue and preferred indifferents</div>
+                    <div class="quiz-option" data-correct="false">The split between reason and emotion</div>
+                </div>
+
+                <div class="quiz-question" id="q4">
+                    <p><strong>4. What does "epoché" mean in Skepticism?</strong></p>
+                    <div class="quiz-option" data-correct="false">The balance of opposing arguments</div>
+                    <div class="quiz-option" data-correct="true">Suspension of judgment</div>
+                    <div class="quiz-option" data-correct="false">Following custom and law</div>
+                    <div class="quiz-option" data-correct="false">The tranquility that results from skepticism</div>
+                </div>
+
+                <div class="quiz-question" id="q5">
+                    <p><strong>5. According to Stoics, what is the only true good?</strong></p>
+                    <div class="quiz-option" data-correct="false">Pleasure</div>
+                    <div class="quiz-option" data-correct="false">Health and wealth</div>
+                    <div class="quiz-option" data-correct="true">Virtue</div>
+                    <div class="quiz-option" data-correct="false">Following nature</div>
+                </div>
+
+                <div class="quiz-question" id="q6">
+                    <p><strong>6. What is the Epicurean tetrapharmakos?</strong></p>
+                    <div class="quiz-option" data-correct="true">The four-part cure (don't fear gods/death; good is easy to obtain; evil is easy to endure)</div>
+                    <div class="quiz-option" data-correct="false">The four types of atomic swerve</div>
+                    <div class="quiz-option" data-correct="false">The four categories of desire</div>
+                    <div class="quiz-option" data-correct="false">The four elements of matter</div>
+                </div>
+
+                <div class="quiz-question" id="q7">
+                    <p><strong>7. How do Pyrrhonian Skeptics justify their actions?</strong></p>
+                    <div class="quiz-option" data-correct="false">Through probability calculations</div>
+                    <div class="quiz-option" data-correct="false">By using reason to determine truth</div>
+                    <div class="quiz-option" data-correct="true">By following appearances, custom, and natural impulses without belief</div>
+                    <div class="quiz-option" data-correct="false">They don't act at all</div>
+                </div>
+
+                <div class="quiz-question" id="q8">
+                    <p><strong>8. What is "amor fati" in Stoicism?</strong></p>
+                    <div class="quiz-option" data-correct="false">Fear of death</div>
+                    <div class="quiz-option" data-correct="true">Love of fate; accepting and embracing what happens</div>
+                    <div class="quiz-option" data-correct="false">Attachment to preferred indifferents</div>
+                    <div class="quiz-option" data-correct="false">The cosmic conflagration</div>
+                </div>
+
+                <button class="btn" onclick="checkAnswers()">Check Answers</button>
+                <button class="btn" onclick="resetQuiz()">Reset Quiz</button>
+                <div id="quiz-results" style="margin-top: 1rem; font-weight: bold;"></div>
+            </div>
+
+            <div class="practice-exercise">
+                <h4>Discussion Questions</h4>
+                <ol>
+                    <li>Which school's approach to achieving tranquility do you find most convincing? Why?</li>
+                    <li>Can the Epicurean really avoid fearing death by reasoning that "death is nothing to us"? What about the process of dying?</li>
+                    <li>Is the Stoic distinction between virtue and preferred indifferents coherent? If health doesn't contribute to happiness, why prefer it?</li>
+                    <li>Can a Skeptic genuinely live without beliefs, or is this psychologically impossible?</li>
+                    <li>Do these ancient philosophies offer relevant wisdom for modern life? Which insights seem most applicable today?</li>
+                    <li>How would each school respond to modern challenges like climate change, social media, or global pandemics?</li>
+                    <li>Is the pursuit of ataraxia (tranquility) the right goal for human life? What might be missing from this conception of the good life?</li>
+                </ol>
+            </div>
+
+            <div class="key-insight">
+                <h3>Further Study</h3>
+                <p><strong>Primary Sources:</strong></p>
+                <ul>
+                    <li><strong>Epicureanism:</strong> Epicurus's "Letter to Menoeceus"; Lucretius's "On the Nature of Things"</li>
+                    <li><strong>Stoicism:</strong> Epictetus's "Enchiridion" and "Discourses"; Marcus Aurelius's "Meditations"; Seneca's "Letters"</li>
+                    <li><strong>Skepticism:</strong> Sextus Empiricus's "Outlines of Pyrrhonism"</li>
+                </ul>
+                
+                <p style="margin-top: 1rem;"><strong>Modern Applications:</strong></p>
+                <ul>
+                    <li>Cognitive Behavioral Therapy draws heavily on Stoic principles (challenging irrational beliefs)</li>
+                    <li>Mindfulness and acceptance practices parallel Stoic acceptance of what is</li>
+                    <li>Scientific skepticism applies ancient skeptical modes to evaluate knowledge claims</li>
+                    <li>Utilitarian ethics develops Epicurean hedonism more systematically</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p><strong>Epicurus, Stoics, and Skeptics</strong></p>
+        <p>Educational Resource Based on Norman Melchert's "The Great Conversation"</p>
+        <p style="margin-top: 1rem; opacity: 0.8;">Ancient Philosophy | Hellenistic Period | Ethics & Epistemology</p>
+    </footer>
+
+    <script>
+        // Navigation
+        const navButtons = document.querySelectorAll('.nav-btn');
+        const sections = document.querySelectorAll('.section');
+
+        navButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const targetSection = button.dataset.section;
+                
+                navButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                sections.forEach(section => section.classList.remove('active'));
+                document.getElementById(targetSection).classList.add('active');
+                
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+
+        // Quiz functionality
+        const quizOptions = document.querySelectorAll('.quiz-option');
+        
+        quizOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                // Remove previous selections in this question
+                const question = this.closest('.quiz-question');
+                question.querySelectorAll('.quiz-option').forEach(opt => {
+                    opt.classList.remove('correct', 'incorrect');
+                });
+                
+                // Mark this selection
+                const isCorrect = this.dataset.correct === 'true';
+                this.classList.add(isCorrect ? 'correct' : 'incorrect');
+            });
+        });
+
+        function checkAnswers() {
+            let correct = 0;
+            let total = 0;
+            
+            document.querySelectorAll('.quiz-question').forEach(question => {
+                const selected = question.querySelector('.quiz-option.correct, .quiz-option.incorrect');
+                if (selected) {
+                    total++;
+                    if (selected.classList.contains('correct')) {
+                        correct++;
+                    }
+                }
+            });
+            
+            const results = document.getElementById('quiz-results');
+            if (total === 0) {
+                results.textContent = 'Please answer some questions first!';
+                results.style.color = '#e74c3c';
+            } else {
+                const percentage = Math.round((correct / total) * 100);
+                results.textContent = `You got ${correct} out of ${total} correct (${percentage}%)`;
+                results.style.color = percentage >= 70 ? '#27ae60' : '#e74c3c';
+            }
+        }
+
+        function resetQuiz() {
+            document.querySelectorAll('.quiz-option').forEach(option => {
+                option.classList.remove('correct', 'incorrect');
+            });
+            document.getElementById('quiz-results').textContent = '';
+        }
+    </script>
+</body>
+</html>
